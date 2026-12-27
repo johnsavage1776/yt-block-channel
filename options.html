@@ -1,36 +1,44 @@
 <!doctype html>
-<meta charset="utf-8">
-<title>Block Channel settings</title>
-<style>
-    :root {
-        color-scheme: light dark
-    }
 
-    body {
-        font: 15px system-ui;
-        max-width: 420px;
-        margin: 40px auto;
-        padding: 0 16px
-    }
+<html lang="en">
+    <head>
+        <meta charset="utf-8">
+        <title>Block Channel settings</title>
+        <style>
+            :root {
+                color-scheme: light dark
+            }
 
-    label {
-        display: block;
-        margin: 12px 0
-    }
+            body {
+                font: 15px system-ui;
+                max-width: 420px;
+                margin: 40px auto;
+                padding: 0 16px
+            }
 
-    input {
-        display: block;
-        width: 100%;
-        margin-top: 4px;
-        padding: 6px
-    }
-</style>
-<h2>GitHub sync</h2>
-<label>Repository (username/repo)<input id="repo"></label>
-<label>File path<input id="path" placeholder="youtube-blocklist.txt"></label>
-<label>Fine-grained token<input id="token" type="password"></label>
-<button id="save">Save and sync</button>
-<p id="status"></p>
-<h2>Blocked channels</h2>
-<ul id="list"></ul>
-<script src="options.js"></script>
+            label {
+                display: block;
+                margin: 12px 0
+            }
+
+            input {
+                display: block;
+                width: 100%;
+                margin-top: 4px;
+                padding: 6px
+            }
+        </style>
+    </head>
+
+    <body>
+        <h2>GitHub sync</h2>
+        <label>Repository (username/repo)<input id="repo"></label>
+        <label>File path<input id="path" placeholder="youtube-blocklist.txt"></label>
+        <label>Fine-grained token<input id="token" type="password"></label>
+        <button id="save">Save and sync</button>
+        <p id="status"></p>
+        <h2>Blocked channels</h2>
+        <ul id="list"></ul>
+        <script src="options.js"></script>
+    </body>
+</html>
