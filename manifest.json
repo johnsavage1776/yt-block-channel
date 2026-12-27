@@ -1,0 +1,17 @@
+{
+  "manifest_version": 2,
+  "name": "YouTube Block Channel",
+  "version": "1.1",
+  "description": "Adds 'Block channel' to YouTube video menus and syncs uBlock filters to GitHub.",
+  "permissions": ["storage", "https://api.github.com/*"],
+  "background": { "scripts": ["background.js"] },
+  "content_scripts": [{ "matches": ["https://www.youtube.com/*"], "js": ["content.js"], "run_at": "document_idle" }],
+  "options_ui": { "page": "options.html", "open_in_tab": true },
+  "browser_specific_settings": {
+    "gecko": {
+      "id": "yt-block-channel@local",
+      "strict_min_version": "140.0",
+      "data_collection_permissions": { "required": ["websiteContent"] }
+    }
+  }
+}
